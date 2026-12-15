@@ -2,8 +2,8 @@
 
 **A Comparative Analysis of Classical Time Series and Machine Learning Models under Different Training-Window Lengths**
 
-Final-year project, Department of Statistics, University of Ibadan — successfully defended, November 2026.
-Author: Teslim Makinde
+Final-year project, Department of Statistics, University of Ibadan. November 2026.
+Teslim Makinde
 
 ## The question
 
